@@ -1,6 +1,3 @@
-# naginata_v17_copyq.conf
-# 薙刀式 v17ベスト版 keymapper 設定ファイル
-
 ## 薙刀式 v18 設定ファイル
 
 * [`naginata_v18.conf`](naginata_v18.conf) - 薙刀式 v18 トップ版の標準設定です。ロールオーバー、順次打鍵、シフト英数モード、各OS向けの文字入力を含みます。
@@ -8,6 +5,9 @@
 * [`naginata_v18_test.conf`](naginata_v18_test.conf) - 動作検証用の実験的な設定です。ワンショット漢直などの新機能や動作確認用の変更が含まれます。通常利用には安定版の設定を推奨します。
 * [`naginata_v18_1shot_kanji.conf`](naginata_v18_1shot_kanji.conf) - ワンショット漢直を追加した拡張設定です。IMEのローマ字テーブルに、漢字・固有名詞・記号の変換定義を登録して利用します。
 * [`naginata_v18_1shot_kanji_mozc.conf`](naginata_v18_1shot_kanji_mozc.conf) - ワンショット漢直を追加し、mozc向けに文字入力を調整した拡張設定です。mozc環境で利用する場合はこちらを使用します。
+
+# naginata_v17_copyq.conf
+# 薙刀式 v17ベスト版 keymapper 設定ファイル
 
 本リポジトリは、大岡俊彦 氏考案の日本語入力配列**「薙刀式（なぎなたしき）v17ベスト版」**（2026年1月発表）を、クロスプラットフォーム対応のキーリマップソフト `houmain/keymapper` で実現するための設定ファイルです。
 
