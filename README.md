@@ -1,3 +1,8 @@
+
+## 薙刀漢直 設定ファイル
+
+* [`naginata_v18_kantyoku_mozc.conf`](naginata_v18_kantyoku_mozc.conf) - 薙刀漢直の設定です。Winodows, Linux, MacOSに対応しています。mozc環境で利用する場合はこちらを使用します。
+
 ## 薙刀式 v18 設定ファイル
 
 * [`naginata_v18.conf`](naginata_v18.conf) - 薙刀式 v18 トップ版の標準設定です。ロールオーバー、順次打鍵、シフト英数モード、各OS向けの文字入力を含みます。
